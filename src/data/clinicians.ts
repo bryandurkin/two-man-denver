@@ -12,6 +12,29 @@ export interface Clinician {
 
 export const clinicians: Clinician[] = [
 	{
+		name: "Andy Glenn",
+		roles: [
+			"Lead Instructor",
+			"Power 4 Conference Staff Umpire",
+			"NCAA Umpire Training Clinician",
+		],
+		image: "/images/andy-glenn-portrait.webp",
+		imageAlt: "Andy Glenn in umpire mask and black jacket making a call",
+		overview:
+			"Twenty-five years at the Division I level — Andy has seen it all, and this December he's bringing that experience to Panama City Beach to teach two-man mechanics, game management, and positioning from the highest levels of the college game.",
+		experience: [
+			{ value: "25", label: "Years of NCAA Division I baseball" },
+			{ value: "16", label: "Division I conference tournaments" },
+			{ value: "15", label: "Years as an NCAA training clinician" },
+		],
+		details: [
+			"Staff umpire for multiple Division I conferences, including Power 4s.",
+			"16 Division I conference tournaments and 1 Division I regional.",
+			"NCAA umpire training clinician for 15 years.",
+			"2002 graduate of the Jim Evans Academy of Professional Umpiring.",
+		],
+	},
+	{
 		name: "Nate Starr",
 		roles: [
 			"Owner, 850 Officials Association",
