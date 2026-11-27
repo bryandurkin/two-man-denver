@@ -21,7 +21,7 @@ export const clinicians: Clinician[] = [
 		image: "/images/andy-glenn-portrait.webp",
 		imageAlt: "Andy Glenn in umpire mask and black jacket making a call",
 		overview:
-			"Twenty-five years at the Division I level — Andy has seen it all, and this December he's bringing that experience to Panama City Beach to teach two-man mechanics, game management, and positioning from the highest levels of the college game.",
+			"Twenty-five years at the Division I level. Andy has seen it all, and this December he's bringing that experience to Panama City Beach to teach two-man mechanics, game management, and positioning from the highest levels of the college game.",
 		experience: [
 			{ value: "25", label: "Years of NCAA Division I baseball" },
 			{ value: "16", label: "Division I conference tournaments" },
@@ -78,7 +78,7 @@ export const clinicians: Clinician[] = [
 	{
 		name: "Craig Mirr",
 		roles: [
-			"Current NCAA Division I Umpire — 4 staffs",
+			"Current NCAA Division I Umpire on 4 staffs",
 			"Former ACC Staff",
 			"1991 Wendelstedt School graduate",
 		],
@@ -107,7 +107,7 @@ export const clinicians: Clinician[] = [
 		image: "/images/scott-harris-portrait.webp",
 		imageAlt: "Portrait of Scott Harris in a navy suit and red tie",
 		overview:
-			"Scott has worked from high school to NCAA Division I. Twenty-nine years behind the plate and on the bases — he's bringing that experience to Panama City Beach to teach two-man mechanics, game management, and positioning from the highest levels of the amateur game.",
+			"Scott has worked from high school to NCAA Division I. Twenty-nine years behind the plate and on the bases. He's bringing that experience to Panama City Beach to teach two-man mechanics, game management, and positioning from the highest levels of the amateur game.",
 		experience: [
 			{ value: "29", label: "Years of umpiring" },
 			{ value: "2022", label: "JUCO World Series umpire" },
@@ -116,10 +116,10 @@ export const clinicians: Clinician[] = [
 		details: [
 			"Vice President of Umpire Development for Perfect Game National since January 1, 2022.",
 			"High school to NCAA Division I non-conference, plus NJCAA and NAIA.",
-			"Panhandle Conference umpire, 2007–2020.",
+			"Panhandle Conference umpire, 2007-2020.",
 			"Umpired the 2022 JUCO World Series in Grand Junction, Colorado.",
 			"11 FHSAA regional semifinals, 2 state semifinals, 3A championship (2013) and 2A championship (2018).",
-			"WWBA World Championships in Jupiter (2014–2020).",
+			"WWBA World Championships in Jupiter (2014-2020).",
 		],
 	},
 	{
@@ -142,14 +142,14 @@ export const clinicians: Clinician[] = [
 			"ACCC Supervisor of Umpires for the last 12 years.",
 			"SIAC Supervisor of Umpires for the last seven years.",
 			"13 conference tournaments and 6 NCAA regionals.",
-			"Runs several umpire camps every year — see nextlevelumpirecamps.com.",
+			"Runs several umpire camps every year. See nextlevelumpirecamps.com.",
 		],
 	},
 	{
 		name: "Denver Dangerfield",
 		roles: [
 			"Camp Host",
-			"Professional Umpire — 8 Years",
+			"Professional Umpire, 8 Years",
 			"Arizona Fall League",
 		],
 		image: "/images/denver-dangerfield-portrait.webp",
