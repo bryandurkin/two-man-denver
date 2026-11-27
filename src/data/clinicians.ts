@@ -122,5 +122,28 @@ export const clinicians: Clinician[] = [
 			"WWBA World Championships in Jupiter (2014–2020).",
 		],
 	},
+	{
+		name: "Kevin Assmann",
+		roles: [
+			"ACCC Supervisor of Umpires",
+			"SIAC Supervisor of Umpires",
+			"Runs Next Level Umpire Camps",
+		],
+		image: "/images/kevin-assmann-portrait.webp",
+		imageAlt: "Portrait of Kevin Assmann in a gray suit and red tie",
+		overview:
+			"Kevin has worked at the highest levels of college baseball and now assigns and develops umpires across multiple conferences. He runs several umpire camps every year with one mission: improve umpiring skills and promote umpires to a higher level.",
+		experience: [
+			{ value: "12", label: "Years as ACCC Supervisor of Umpires" },
+			{ value: "7", label: "Years as SIAC Supervisor of Umpires" },
+			{ value: "6", label: "NCAA regionals" },
+		],
+		details: [
+			"ACCC Supervisor of Umpires for the last 12 years.",
+			"SIAC Supervisor of Umpires for the last seven years.",
+			"13 conference tournaments and 6 NCAA regionals.",
+			"Runs several umpire camps every year — see nextlevelumpirecamps.com.",
+		],
+	},
 
 ];
