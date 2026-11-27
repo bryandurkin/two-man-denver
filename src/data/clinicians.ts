@@ -54,28 +54,6 @@ export const clinicians: Clinician[] = [
 			"Officiating is more than making the right call. It's about integrity, preparation, leadership, and earning respect through professionalism.",
 	},
 	{
-		name: "David Arrieta",
-		roles: [
-			"MLB Call-Up Umpire",
-			"Triple-A Crew Chief",
-			"2026 World Baseball Classic",
-		],
-		image: "/images/david-arrieta-portrait.webp",
-		imageAlt: "Portrait of David Arrieta",
-		overview:
-			"David has officiated at the highest levels of baseball, from the Venezuelan Winter League and Minor League Baseball through the Caribbean Series and World Baseball Classic. He brings extensive experience in two-man mechanics, positioning, and game management to the camp.",
-		experience: [
-			{ value: "20+", label: "Years in Venezuelan Winter League" },
-			{ value: "17", label: "Winter League championships" },
-			{ value: "6", label: "Years as an MLB call-up umpire" },
-		],
-		details: [
-			"Venezuelan Winter League: 15 years as crew chief and 7 Caribbean Series.",
-			"Minor League Baseball: 14 years, including 9 at Triple-A and 7 as a Triple-A crew chief.",
-			"NCAA Division I & II: assignments in the ACC, American Conference, and FCU.",
-		],
-	},
-	{
 		name: "Craig Mirr",
 		roles: [
 			"Current NCAA Division I Umpire on 4 staffs",
@@ -120,29 +98,6 @@ export const clinicians: Clinician[] = [
 			"Umpired the 2022 JUCO World Series in Grand Junction, Colorado.",
 			"11 FHSAA regional semifinals, 2 state semifinals, 3A championship (2013) and 2A championship (2018).",
 			"WWBA World Championships in Jupiter (2014-2020).",
-		],
-	},
-	{
-		name: "Kevin Assmann",
-		roles: [
-			"ACCC Supervisor of Umpires",
-			"SIAC Supervisor of Umpires",
-			"Runs Next Level Umpire Camps",
-		],
-		image: "/images/kevin-assmann-portrait.webp",
-		imageAlt: "Portrait of Kevin Assmann in a gray suit and red tie",
-		overview:
-			"Kevin has worked at the highest levels of college baseball and now assigns and develops umpires across multiple conferences. He runs several umpire camps every year with one mission: improve umpiring skills and promote umpires to a higher level.",
-		experience: [
-			{ value: "12", label: "Years as ACCC Supervisor of Umpires" },
-			{ value: "7", label: "Years as SIAC Supervisor of Umpires" },
-			{ value: "6", label: "NCAA regionals" },
-		],
-		details: [
-			"ACCC Supervisor of Umpires for the last 12 years.",
-			"SIAC Supervisor of Umpires for the last seven years.",
-			"13 conference tournaments and 6 NCAA regionals.",
-			"Runs several umpire camps every year. See nextlevelumpirecamps.com.",
 		],
 	},
 	{
