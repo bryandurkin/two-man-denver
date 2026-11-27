@@ -97,5 +97,30 @@ export const clinicians: Clinician[] = [
 			"1991 graduate of the Wendelstedt School for Umpires.",
 		],
 	},
+	{
+		name: "Scott Harris",
+		roles: [
+			"VP of Umpire Development, Perfect Game",
+			"2022 JUCO World Series Umpire",
+			"Former Panhandle Conference Umpire",
+		],
+		image: "/images/scott-harris-portrait.webp",
+		imageAlt: "Portrait of Scott Harris in a navy suit and red tie",
+		overview:
+			"Scott has worked from high school to NCAA Division I. Twenty-nine years behind the plate and on the bases — he's bringing that experience to Panama City Beach to teach two-man mechanics, game management, and positioning from the highest levels of the amateur game.",
+		experience: [
+			{ value: "29", label: "Years of umpiring" },
+			{ value: "2022", label: "JUCO World Series umpire" },
+			{ value: "8", label: "NJCAA Region 8 / Florida JC state tournaments" },
+		],
+		details: [
+			"Vice President of Umpire Development for Perfect Game National since January 1, 2022.",
+			"High school to NCAA Division I non-conference, plus NJCAA and NAIA.",
+			"Panhandle Conference umpire, 2007–2020.",
+			"Umpired the 2022 JUCO World Series in Grand Junction, Colorado.",
+			"11 FHSAA regional semifinals, 2 state semifinals, 3A championship (2013) and 2A championship (2018).",
+			"WWBA World Championships in Jupiter (2014–2020).",
+		],
+	},
 
 ];
