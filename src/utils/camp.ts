@@ -28,6 +28,7 @@ export interface CampInfo {
 	instructors_headline: string;
 	instructors_note: string;
 	instructor_names: string;
+	paid_games_note: string;
 	gear_note: string;
 	location_notes: string;
 	map_url: string;
@@ -61,13 +62,15 @@ const DEFAULTS: CampInfo = {
 	],
 	schedule: [
 		{ date: "Thursday, Dec 10", name: "Day 1", details: "6:00 PM–9:00 PM\nCheck-in: 5:30–6:00 PM\nOpening session + classroom work" },
-		{ date: "Friday, Dec 11", name: "Day 2", details: "~8:00 AM–4:00 PM\nLive reps, on-field evaluations, and tournament games" },
-		{ date: "Saturday, Dec 12", name: "Day 3", details: "~8:00 AM–4:00 PM\nLive reps, on-field evaluations, and tournament games" },
+		{ date: "Friday, Dec 11", name: "Day 2", details: "8:00 AM–4:00 PM\nLive reps, on-field evaluations, and tournament games" },
+		{ date: "Saturday, Dec 12", name: "Day 3", details: "8:00 AM–4:00 PM\nLive reps, on-field evaluations, and tournament games" },
 		{ date: "Sunday, Dec 13", name: "Day 4", details: "8:00 AM–12:30 PM\nFinal day sessions + closing / wrap-up" },
 	],
 	instructors_headline: "College supervisors & MiLB umpires",
 	instructors_note: "College coordinators in attendance.",
 	instructor_names: "",
+	paid_games_note:
+		"Games are available after camp hours — work the tournament games running alongside camp and get paid for it. Every camper also gets a guaranteed spot in the tournament running alongside camp.",
 	gear_note: "Bring all umpire gear and be prepared for live-game assignments during camp.",
 	location_notes: "",
 	map_url: "",

@@ -383,6 +383,26 @@ textarea:focus-visible {
 	border-bottom: 2px solid var(--brand-red);
 }
 
+/* Callout: highlighted note under a section (e.g. paid game opportunity) */
+.callout {
+	display: flex;
+	flex-direction: column;
+	gap: var(--space-2);
+	padding: var(--space-6) var(--space-8);
+	background: var(--surface-raised);
+	border: 1px solid var(--brand-red);
+	border-left: 6px solid var(--brand-red);
+	box-shadow: var(--shadow-glow);
+}
+.callout > * {
+	margin: 0;
+}
+@media (max-width: 480px) {
+	.callout {
+		padding: var(--space-4);
+	}
+}
+
 /* Info row (icon + content) */
 .info-row {
 	display: flex;

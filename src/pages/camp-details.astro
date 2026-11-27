@@ -69,6 +69,15 @@ const directions = getDirections(camp);
 					))
 				}
 			</div>
+			{
+				camp.paid_games_note && (
+					<div class="callout" id="paid-games">
+						<p class="eyebrow">Paid game opportunity</p>
+						<p class="h-card">Work the tournament. Get paid.</p>
+						<p class="muted" style="white-space: pre-line" {...edit.paid_games_note}>{camp.paid_games_note}</p>
+					</div>
+				)
+			}
 		</div>
 	</section>
 
