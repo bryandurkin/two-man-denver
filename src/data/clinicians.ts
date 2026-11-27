@@ -145,5 +145,27 @@ export const clinicians: Clinician[] = [
 			"Runs several umpire camps every year — see nextlevelumpirecamps.com.",
 		],
 	},
-
+	{
+		name: "Denver Dangerfield",
+		roles: [
+			"Camp Host",
+			"Professional Umpire — 8 Years",
+			"Arizona Fall League",
+		],
+		image: "/images/denver-dangerfield-portrait.webp",
+		imageAlt: "Denver Dangerfield in umpire gear, smiling on the field",
+		overview:
+			"Your host for the Two-Man Instructional Camp, Denver has worked at the highest levels of the game, with 11 years at the college level and 8 years at the professional level, including championship assignments in High-A, Double-A, and Triple-A.",
+		experience: [
+			{ value: "11", label: "Years at the college level" },
+			{ value: "8", label: "Years at the professional level" },
+			{ value: "3", label: "Minor League championships worked" },
+		],
+		details: [
+			"Worked the championship in High-A, Double-A, and Triple-A.",
+			"Assigned to the Arizona Fall League this past year.",
+			"Worked the Conference Carolinas conference tournament.",
+			"Perfect Game assignments in the Panhandle for the past five years.",
+		],
+	},
 ];
