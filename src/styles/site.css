@@ -886,6 +886,12 @@ textarea:focus-visible {
 	font-size: 26px;
 }
 
+/* Vertical video embeds (Facebook/Instagram reels) in posts: keep them phone-width */
+.prose .emdash-iframe:has(iframe[src*="facebook.com/plugins/video"]) {
+	max-width: 360px;
+	margin-inline: auto;
+}
+
 /* Blog: article (Day theme for reading) */
 .article {
 	background: var(--day-surface);
